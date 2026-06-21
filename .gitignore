@@ -1,0 +1,12 @@
+# ASLA commit edilmemesi gerekenler
+.env
+.env.*
+!.env.example
+*.key
+wallet*.json
+keypair*.json
+
+node_modules/
+dist/
+*.log
+.DS_Store
